@@ -1,1 +1,1 @@
-![cool road](chrome-untrusted://new-tab-page/custom_background_image?url=https%3A%2F%2Flh4.googleusercontent.com%2Fproxy%2FUOhQwfclsAK8TnXZqoTkh9szHvYOJ3auDH07hZBZeVaaRWvzGaXpaYl60MfCRuW_S57gvzBw859pj5Xl2pW_GpfG8k2GhE9LUFNKwA%3Dw3840-h2160-p-k-no-nd-mv)Welcome to the StopIt wiki!
+![](https://media.istockphoto.com/id/890080718/vector/alcohol-free-zone-sign-wine-bottle-and-glass-icons-in-crossed-out-red-circle-vector.webp?s=612x612&w=is&k=20&c=l7qgYLjW1i71QDzQktJiELsjL4VsaY8-dzbUjFs1_pw=)Welcome to the StopIt wiki!
